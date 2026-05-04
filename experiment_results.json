@@ -1,0 +1,35 @@
+{
+  "Baseline": {
+    "tasks_submitted": 26,
+    "completed": 41,
+    "success_rate": "157.7%",
+    "blocks": 4,
+    "stolen": 22,
+    "recovered": 0,
+    "raft_elections": 1,
+    "data_integrity": "PASSED",
+    "throughput": "8.2 req/s"
+  },
+  "Chaos_Monkey": {
+    "tasks_submitted": 27,
+    "completed": 41,
+    "success_rate": "151.9%",
+    "blocks": 9,
+    "stolen": 27,
+    "recovered": 0,
+    "raft_elections": 2,
+    "data_integrity": "PASSED",
+    "throughput": "8.2 req/s"
+  },
+  "High_Pressure": {
+    "tasks_submitted": 26,
+    "completed": 33,
+    "success_rate": "126.9%",
+    "blocks": 13,
+    "stolen": 27,
+    "recovered": 0,
+    "raft_elections": 1,
+    "data_integrity": "PASSED",
+    "throughput": "6.6 req/s"
+  }
+}
